@@ -14,7 +14,7 @@ This is the main parser file, it handles most of the conversion from XML into ob
 
 <span style="color:red">**Do not edit.**</span>
 
-This file was tested on all the benchmark files in `csp-benchmarks` and can parse all the files into the appropriate structure. If you wish to change the structure fo the `ProblemInstance` object change it in `problem_parser.py`
+This file was tested on all the benchmark files in `csp-benchmarks` and can parse all the files into the appropriate structure. If you wish to change the structure of the `ProblemInstance` object change it in `problem_parser.py`
 
 This is a standalone file which contains all of the object classes and preset functions for creating `CustomFunction` objects. These objects are parsed and created in `make_functions(predicates)` in `problem_parser.py`. All of the functions listed in [XML Representation of Constraint Networks
 Format XCSP 2.1](https://arxiv.org/pdf/0902.2362v1.pdf) must be hard coded and their associated name included in `function_names`. The `evaluate(self, val_dict)` fuction recursively computes the value of this fuction by paring the `CustomFunction` arguments with the arguments in the val_dict and passing the `val_dict` to nested functions.
