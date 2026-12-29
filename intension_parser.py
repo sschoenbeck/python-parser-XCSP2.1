@@ -115,8 +115,7 @@ def f_xor(args) -> bool:
 
 def f_iff(args) -> bool:
     p, q = args[0:2]
-    print('Encountered iff, this is implemented as logical AND')
-    return bool(p) and bool(q)
+    return bool(p) == bool(q)
 
 
 # Control
@@ -194,9 +193,10 @@ class CustomFunction:
                     arg_eval.append(val_dict[arg])
                 else:
                     # Arg is not a var or function so it is assumed to be a literal
-                    if arg.lower == 'False':
+                    token = arg.lower()
+                    if token == 'false':
                         literal_val = False
-                    elif arg.lower == 'True':
+                    elif token == 'true':
                         literal_val = True
                     else:
                         literal_val = int(arg)
